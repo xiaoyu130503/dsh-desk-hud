@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Floating info panel",
+    "description": "Adds a draggable info panel over the window: local time and date, lunar date, today's festival or the next one, current weather, public IP with its city, a second time zone, a countdown, a stopwatch, and your DeepSeek wallet balance. Drag the title bar to move it, and open the sliders button to choose the second time zone, set the countdown target, pick a manual city when the IP lookup is wrong, or hide the balance; the position, both timers and the manual city are remembered in the browser. The location comes from Chinese IP databases first (ipip.net, then ip.sb and ipwho.is), the weather from wttr.in for that city, and the balance from the signed-in DeepSeek account, so network access is required and the balance shows “Signed out” until you sign in. The arrow button collapses the panel to a small clock pill.",
+    "detail": "docs/DETAIL.md"
+  }
+}
