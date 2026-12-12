@@ -1,0 +1,5 @@
+# DSH plugin bundle: no build output, no dependencies installed in-tree.
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
